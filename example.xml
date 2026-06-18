@@ -1,0 +1,199 @@
+<document id="3bfeeb98-e0d8-4a3d-9dcb-1b93af3de79a_20260528">
+  <metadata id="3bfeeb98-e0d8-4a3d-9dcb-1b93af3de79a_20260528" dossierid="HGB_1_120_071" dossiertype="" location="POINT(2611873.3548025955 1266852.6137728435)" year="1476" pages="13" source="Gerichtsarchiv" language="german" checked_by_gpt="false" text="Niklin Holtschumacher u. Felixin sin efrau, verkaufen an Heinrich Billing Wirt zem Hirtzen ư seine Frau Kathrin, ein halb Juchart mit Reben, gelegen in der Maltzgassen zwüschen des benanten Koufers u. Claus Ruger des ferwers garten, zinset von eig. 8 sh. 4 dn. dem Spital, sonstfrei, um 16 ℔."/><text>
+    <token token_id="0">Niklin</token>
+    <token token_id="1">Holtschumacher</token>
+    <token token_id="2">u</token>
+    <token token_id="3">.</token>
+    <token token_id="4">Felixin</token>
+    <token token_id="5">sin</token>
+    <token token_id="6">efrau</token>
+    <token token_id="7">,</token>
+    <token token_id="8">verkaufen</token>
+    <token token_id="9">an</token>
+    <token token_id="10">Heinrich</token>
+    <token token_id="11">Billing</token>
+    <token token_id="12">Wirt</token>
+    <token token_id="13">zem</token>
+    <token token_id="14">Hirtzen</token>
+    <token token_id="15">ư</token>
+    <token token_id="16">seine</token>
+    <token token_id="17">Frau</token>
+    <token token_id="18">Kathrin</token>
+    <token token_id="19">,</token>
+    <token token_id="20">ein</token>
+    <token token_id="21">halb</token>
+    <token token_id="22">Juchart</token>
+    <token token_id="23">mit</token>
+    <token token_id="24">Reben</token>
+    <token token_id="25">,</token>
+    <token token_id="26">gelegen</token>
+    <token token_id="27">in</token>
+    <token token_id="28">der</token>
+    <token token_id="29">Maltzgassen</token>
+    <token token_id="30">zwüschen</token>
+    <token token_id="31">des</token>
+    <token token_id="32">benanten</token>
+    <token token_id="33">Koufers</token>
+    <token token_id="34">u</token>
+    <token token_id="35">.</token>
+    <token token_id="36">Claus</token>
+    <token token_id="37">Ruger</token>
+    <token token_id="38">des</token>
+    <token token_id="39">ferwers</token>
+    <token token_id="40">garten</token>
+    <token token_id="41">,</token>
+    <token token_id="42">zinset</token>
+    <token token_id="43">von</token>
+    <token token_id="44">eig</token>
+    <token token_id="45">.</token>
+    <token token_id="46">8</token>
+    <token token_id="47">sh</token>
+    <token token_id="48">.</token>
+    <token token_id="49">4</token>
+    <token token_id="50">dn</token>
+    <token token_id="51">.</token>
+    <token token_id="52">dem</token>
+    <token token_id="53">Spital</token>
+    <token token_id="54">,</token>
+    <token token_id="55">sonstfrei</token>
+    <token token_id="56">,</token>
+    <token token_id="57">um</token>
+    <token token_id="58">16</token>
+    <token token_id="59">℔</token>
+    <token token_id="60">.</token>
+  </text>
+  <spans>
+    <span id="0" start="0" end="1" element="reference" class="per" confidence="1.0" text="Niklin Holtschumacher" numerus="sgl" specificity="spc" subclass="">
+      <span id="7" start="0" end="1" element="head" class="nam" confidence="1.0" text="Niklin Holtschumacher"/>
+    </span>
+    <span id="1" start="4" end="6" element="reference" class="per" confidence="1.0" text="Felixin sin efrau" numerus="sgl" specificity="spc" subclass="">
+      <span id="8" start="4" end="4" element="head" class="nam" confidence="1.0" text="Felixin"/>
+      <span id="9" start="5" end="6" element="appo" class="fam" confidence="1.0" text="sin efrau">
+        <span id="10" start="5" end="5" element="reference" class="per" confidence="1.0" text="sin" numerus="sgl" specificity="spc" subclass="">
+          <span id="10_head" start="5" end="5" element="head" class="pro" confidence="1.0" text="sin"/>
+        </span>
+        <span id="11" start="6" end="6" element="head" class="fam" confidence="1.0" text="efrau"/>
+      </span>
+    </span>
+    <span id="2" start="8" end="8" element="trigger" class="sale" confidence="0.89" text="verkaufen"/>
+    <span id="3" start="10" end="14" element="reference" class="per" confidence="1.0" text="Heinrich Billing Wirt zem Hirtzen" numerus="sgl" specificity="spc" subclass="">
+      <span id="12" start="10" end="11" element="head" class="nam" confidence="1.0" text="Heinrich Billing"/>
+      <span id="13" start="12" end="14" element="appo" class="occ" confidence="1.0" text="Wirt zem Hirtzen">
+        <span id="14" start="12" end="12" element="head" class="occ" confidence="1.0" text="Wirt" norm="wirt" OhdAB="https://database.factgrid.de/wiki/Item:Q685709"/>
+        <span id="15" start="13" end="14" element="reference" class="org" confidence="0.97" text="zem Hirtzen" numerus="sgl" specificity="spc" subclass="">
+          <span id="16" start="13" end="14" element="head" class="nam" confidence="0.92" text="zem Hirtzen" norm="Zum Hirtzen"/>
+        </span>
+      </span>
+    </span>
+    <span id="4" start="16" end="18" element="reference" class="per" confidence="1.0" text="seine Frau Kathrin" numerus="sgl" specificity="spc" subclass="">
+      <span id="17" start="16" end="17" element="appo" class="fam" confidence="1.0" text="seine Frau">
+        <span id="19" start="16" end="16" element="reference" class="per" confidence="1.0" text="seine" numerus="sgl" specificity="spc" subclass="">
+          <span id="19_head" start="16" end="16" element="head" class="pro" confidence="1.0" text="seine"/>
+        </span>
+        <span id="20" start="17" end="17" element="head" class="fam" confidence="1.0" text="Frau"/>
+      </span>
+      <span id="18" start="18" end="18" element="head" class="nam" confidence="1.0" text="Kathrin"/>
+    </span>
+    <span id="5" start="20" end="55" element="reference" class="fac" confidence="0.96" text="ein halb Juchart mit Reben , gelegen in der Maltzgassen zwüschen des benanten Koufers u . Claus Ruger des ferwers garten , zinset von eig . 8 sh . 4 dn . dem Spital , sonstfrei" numerus="sgl" specificity="spc" subclass="">
+      <span id="21" start="24" end="24" element="head" class="type" confidence="0.93" text="Reben" norm="Reben"/>
+      <span id="22" start="26" end="40" element="attr" class="loc" confidence="0.99" text="gelegen in der Maltzgassen zwüschen des benanten Koufers u . Claus Ruger des ferwers garten">
+        <span id="24" start="28" end="29" element="reference" class="fac" confidence="0.99" text="der Maltzgassen" numerus="sgl" specificity="spc" subclass="street">
+          <span id="27" start="29" end="29" element="head" class="nam" confidence="0.99" text="Maltzgassen"/>
+        </span>
+        <span id="25" start="31" end="33" element="reference" class="fac" confidence="0.7" text="des benanten Koufers" numerus="sgl" specificity="spc" subclass="">
+          <span id="28" start="31" end="33" element="attr" class="owner" confidence="0.69" text="des benanten Koufers">
+            <span id="29" start="31" end="33" element="reference" class="per" confidence="0.96" text="des benanten Koufers" numerus="sgl" specificity="spc" subclass="">
+              <span id="30" start="33" end="33" element="head" class="role" confidence="0.96" text="Koufers"/>
+            </span>
+          </span>
+        </span>
+        <span id="26" start="36" end="40" element="reference" class="fac" confidence="0.91" text="Claus Ruger des ferwers garten" numerus="sgl" specificity="spc" subclass="">
+          <span id="31" start="36" end="39" element="attr" class="owner" confidence="1.0" text="Claus Ruger des ferwers">
+            <span id="33" start="36" end="39" element="reference" class="per" confidence="1.0" text="Claus Ruger des ferwers" numerus="sgl" specificity="spc" subclass="">
+              <span id="34" start="36" end="37" element="head" class="nam" confidence="1.0" text="Claus Ruger"/>
+              <span id="35" start="38" end="39" element="appo" class="occ" confidence="1.0" text="des ferwers">
+                <span id="36" start="39" end="39" element="head" class="occ" confidence="0.97" text="ferwers" norm="färber" OhdAB="https://database.factgrid.de/wiki/Item:Q670876"/>
+              </span>
+            </span>
+          </span>
+          <span id="32" start="40" end="40" element="head" class="type" confidence="1.0" text="garten" norm="Garten"/>
+        </span>
+      </span>
+      <span id="23" start="42" end="55" element="attr" class="dues" confidence="1.0" text="zinset von eig . 8 sh . 4 dn . dem Spital , sonstfrei">
+        <span id="37" start="42" end="42" element="trigger" class="due" confidence="1.0" text="zinset"/>
+        <span id="38" start="43" end="45" element="other" class="other" confidence="0.76" text="von eig ."/>
+        <span id="39" start="46" end="51" element="value" class="money" confidence="0.94" text="8 sh . 4 dn ." norm="8.0 Schilling|4.0 Denare"/>
+        <span id="40" start="52" end="53" element="reference" class="org" confidence="0.97" text="dem Spital" numerus="sgl" specificity="spc" subclass="">
+          <span id="41" start="53" end="53" element="head" class="type" confidence="1.0" text="Spital" norm="Heiliggeist-Spital"/>
+        </span>
+      </span>
+    </span>
+    <span id="6" start="58" end="60" element="value" class="money" confidence="1.0" text="16 ℔ ." norm="16.0 Pfund"/>
+  </spans>
+    <relations>
+        <relation id="1" from="10" to="0" class="coref"/>
+        <relation id="2" from="19" to="3" class="coref"/>
+    </relations>
+  <eventGroups>
+    <eventGroup event_id="0" class="due-obligation" start="42" end="53" ref="23" type="state" tense="unk" polarity="unk" modality="unk">
+      <trigger ref="37" text="zinset"/>
+      <event event_id="0.0">
+        <role role="cause" confidence="1.0" ref="38" text="von eig ."/>
+        <role role="interest" confidence="1.0" ref="39" text="8 sh . 4 dn ."/>
+        <role role="beneficiary" confidence="1.0" ref="40" text="dem Spital"/>
+      </event>
+    </eventGroup>
+    <eventGroup event_id="1" class="property-purchase" start="0" end="60" ref="" type="event" tense="unk" polarity="unk" modality="unk">
+      <trigger ref="2" text="verkaufen"/>
+      <event event_id="1.0">
+        <role role="seller" confidence="0.99" ref="0" text="Niklin Holtschumacher"/>
+        <role role="seller" confidence="1.0" ref="1" text="Felixin sin efrau"/>
+        <role role="buyer" confidence="1.0" ref="3" text="Heinrich Billing Wirt zem Hirtzen"/>
+        <role role="buyer" confidence="1.0" ref="4" text="seine Frau Kathrin"/>
+        <role role="property" confidence="1.0" ref="5" text="ein halb Juchart mit Reben , gelegen in der Maltzgassen zwüschen des benanten Koufers u . Claus Ruger des ferwers garten , zinset von eig . 8 sh . 4 dn . dem Spital , sonstfrei"/>
+        <role role="price" confidence="1.0" ref="6" text="16 ℔ ."/>
+      </event>
+    </eventGroup>
+    <eventGroup event_id="2" class="family" start="5" end="6" ref="9" type="state" tense="unk" polarity="unk" modality="unk">
+      <trigger start="6" end="6" text="efrau" ref="11"/>
+      <event event_id="2.0">
+        <role role="family-a" ref="1" text="Felixin sin efrau"/>
+        <role role="family-b" ref="10" text="sin"/>
+      </event>
+    </eventGroup>
+    <eventGroup event_id="3" class="employment" start="12" end="14" ref="13" type="state" tense="unk" polarity="unk" modality="unk">
+      <trigger start="12" end="12" text="Wirt" ref="14"/>
+      <event event_id="3.0">
+        <role role="employee" ref="3" text="Heinrich Billing Wirt zem Hirtzen"/>
+        <role role="employer" ref="15" text="zem Hirtzen"/>
+      </event>
+    </eventGroup>
+    <eventGroup event_id="4" class="family" start="16" end="17" ref="17" type="state" tense="unk" polarity="unk" modality="unk">
+      <trigger start="17" end="17" text="Frau" ref="20"/>
+      <event event_id="4.0">
+        <role role="family-a" ref="4" text="seine Frau Kathrin"/>
+        <role role="family-b" ref="19" text="seine"/>
+      </event>
+    </eventGroup>
+    <eventGroup event_id="5" class="topological" start="26" end="40" ref="22" type="state" tense="unk" polarity="unk" modality="unk">
+      <event event_id="5.0">
+        <role role="location-a" ref="5" text="ein halb Juchart mit Reben , gelegen in der Maltzgassen zwüschen des benanten Koufers u . Claus Ruger des ferwers garten , zinset von eig . 8 sh . 4 dn . dem Spital , sonstfrei"/>
+        <role role="location-b" ref="24" text="der Maltzgassen"/>
+        <role role="location-b" ref="25" text="des benanten Koufers"/>
+        <role role="location-b" ref="26" text="Claus Ruger des ferwers garten"/>
+      </event>
+    </eventGroup>
+    <eventGroup event_id="6" class="ownership" start="31" end="33" ref="28" type="state" tense="unk" polarity="unk" modality="unk">
+      <event event_id="6.0">
+        <role role="property" ref="25" text="des benanten Koufers"/>
+        <role role="owner" ref="29" text="des benanten Koufers"/>
+      </event>
+    </eventGroup>
+    <eventGroup event_id="7" class="ownership" start="36" end="39" ref="31" type="state" tense="unk" polarity="unk" modality="unk">
+      <event event_id="7.0">
+        <role role="property" ref="26" text="Claus Ruger des ferwers garten"/>
+        <role role="owner" ref="33" text="Claus Ruger des ferwers"/>
+      </event>
+    </eventGroup>
+  </eventGroups>
+</document>
